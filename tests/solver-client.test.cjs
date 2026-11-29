@@ -118,9 +118,11 @@ test("离线完整worker脚本在真正独立线程处理13种食材，主线程
   ).foods.filter((f) =>
     ["kcal", "protein", "fat", "carbs"].every((k) => f[k] !== null),
   );
+  const mealFoods = foods.slice(0, 13);
+  assert.equal(mealFoods.length, 13);
   const input = {
     ...sample,
-    rows: foods.map((food, i) => ({
+    rows: mealFoods.map((food, i) => ({
       id: String(i),
       food,
       meal: "全天",
