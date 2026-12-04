@@ -1791,6 +1791,28 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-11-30外卖套餐实付24.70元。清蒸鲈鱼180g（含骨）130kcal，卤鸡腿109g（带皮带骨）180kcal，番茄炒蛋232g（可能含较多汤汁）150kcal，熟米饭原重273g，剩50～70g，按实际吃213g估算约247kcal，合计707kcal。蛋白质约57.5g、脂肪约24.6g、碳水约64.2g为依据商家估计与熟米饭参考数据的粗略估算，不是实测值。鱼鸡腿含骨，实际摄入量不等于称重；734g是便于整份选择的占位重量，不应作为可食净重或与其他食品按克直接比较。",
       "fiberEstimated": true,
       "fiberSource": "未提供，暂填0，不代表实测值"
+    },
+    {
+      "id": "takeout-combo-20261204-pepper-pork-chicken-leg",
+      "name": "辣椒炒肉鸡腿套餐",
+      "brand": "外卖套餐（店名待补）",
+      "category": "外卖套餐",
+      "kcal": 124.2408,
+      "protein": 5.2457,
+      "fat": 4.8316,
+      "carbs": 14.9089,
+      "sodium": null,
+      "fiber": 0,
+      "weightMode": "整份套餐按1份记录；724.4g含鸡腿骨和米饭菜汤，不是可食净重",
+      "flavor": "辣椒炒肉+番茄炒蛋+卤鸡腿+米饭（含菜汤）",
+      "edibleRatio": 1,
+      "nutritionBasis": "edible",
+      "unitGrams": 724.4,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-04照片实称：辣椒炒肉106.5g（青椒多、瘦肉少）约140kcal、蛋白质9g、脂肪10g、碳水5g；番茄炒蛋152.4g约120kcal、蛋白质7g、脂肪8g、碳水5g；卤鸡腿69.1g（带骨）约110kcal、蛋白质12g、脂肪7g；米饭和两道菜汤汁396.4g（423.9g含盒减空盒27.5g）约530kcal、蛋白质10g、脂肪10g、碳水98g。整份估算900kcal，蛋白质38g、脂肪35g、碳水108g，热量不确定范围约800～1050kcal。汤汁油脂计入米饭项，避免重复计算。全部为估算，非营养实测；鸡腿带骨。",
+      "fiberEstimated": true,
+      "fiberSource": "未知暂填0，不代表实测"
     }
   ],
   "priceDefaults": [
