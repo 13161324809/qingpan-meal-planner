@@ -1812,6 +1812,28 @@
       "notes": "2026-12-04照片实称：辣椒炒肉106.5g（青椒多、瘦肉少）约140kcal、蛋白质9g、脂肪10g、碳水5g；番茄炒蛋152.4g约120kcal、蛋白质7g、脂肪8g、碳水5g；卤鸡腿69.1g（带骨）约110kcal、蛋白质12g、脂肪7g；米饭和两道菜汤汁396.4g（423.9g含盒减空盒27.5g）约530kcal、蛋白质10g、脂肪10g、碳水98g。整份估算900kcal，蛋白质38g、脂肪35g、碳水108g，热量不确定范围约800～1050kcal。汤汁油脂计入米饭项，避免重复计算。全部为估算，非营养实测；鸡腿带骨。",
       "fiberEstimated": true,
       "fiberSource": "未知暂填0，不代表实测"
+    },
+    {
+      "id": "takeout-estimate-20261204-secret-koushuiji",
+      "name": "秘制口水鸡（估算）",
+      "brand": "外卖（店名待补）",
+      "category": "外卖",
+      "kcal": 220,
+      "protein": 20,
+      "fat": 15,
+      "carbs": 2,
+      "sodium": null,
+      "fiber": 0,
+      "weightMode": "仅按去骨可食鸡肉及附着红油酱汁的重量计；骨头和剩余未吃的油汁不计",
+      "flavor": "秘制口水鸡（带皮红油）",
+      "edibleRatio": 1,
+      "nutritionBasis": "edible",
+      "unitGrams": 100,
+      "countMode": false,
+      "price": null,
+      "notes": "2026-12-04根据菜名及常见口水鸡做法暂估每100g可食部分220kcal、蛋白质20g、脂肪15g、碳水2g。合理热量粗估约180～260kcal/100g，鸡皮、红油、糖、肉与酱汁比例可显著影响。未提供商家重量或实物照片；并非商家标示或实测。带骨整份重量不能直接代入，吃掉的红油应计入；购买后建议称去骨鸡肉及实际吃掉的油汁并修正。",
+      "fiberEstimated": true,
+      "fiberSource": "未知，暂填0非实测"
     }
   ],
   "priceDefaults": [
