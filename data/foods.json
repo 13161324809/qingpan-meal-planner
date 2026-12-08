@@ -1878,6 +1878,28 @@
       "notes": "2026-12-06午餐照片实称：卤鸡腿71.3g（带皮带骨），估115kcal、蛋白质13g、脂肪7g；辣椒炒肉118.0g（青椒多，瘦肉片）估160kcal、蛋白质11g、脂肪11g、碳水5g；番茄炒蛋91.4g估80kcal、蛋白质4g、脂肪5g、碳水4g；米饭及菜汤实际摄入501.3g（含碗）减57.1g（剩余含同碗）=444.2g，估560kcal、蛋白质11g、脂肪9g、碳水109g。整顿估915kcal、蛋白质39g、脂肪32g、碳水118g；热量可能约800～1050kcal。菜汤和油汁已纳入米饭项避免漏算；鸡腿含骨。食物实际称重合计724.9g仅作整份记录，不代表净可食重量。",
       "fiberEstimated": true,
       "fiberSource": "未知，暂填0非实测"
+    },
+    {
+      "id": "takeout-combo-20261208-double-drumsticks-pepper-pork",
+      "name": "双卤鸡腿辣椒炒肉番茄炒蛋饭（2026-12-08）",
+      "brand": "外卖（店名待补）",
+      "category": "外卖",
+      "kcal": 123.4711,
+      "protein": 6.5662,
+      "fat": 3.9912,
+      "carbs": 15.1925,
+      "sodium": null,
+      "fiber": 0,
+      "weightMode": "整份实称（鸡腿含骨）",
+      "flavor": "卤鸡腿、番茄炒蛋、辣椒炒肉、米饭",
+      "edibleRatio": 1,
+      "nutritionBasis": "edible",
+      "unitGrams": 776.7,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-08午餐，用户确认米饭413g为实际吃掉的重量。卤鸡腿2个带骨133.4g，估215kcal/P25g/F12g/C1g；番茄炒蛋132.7g，估125kcal/P6g/F8g/C7g；辣椒炒肉97.6g，估140kcal/P10g/F10g/C4g；熟米饭实吃413g，估479kcal/P10g/F1g/C106g。合计称重776.7g（鸡腿含骨），估959kcal、蛋白质51g、脂肪31g、碳水118g；外卖用油和骨头造成误差，热量约850～1100kcal。保存为整份估算，不宜按重量精确缩放到其他份量。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算，0为占位"
     }
   ],
   "priceDefaults": [
