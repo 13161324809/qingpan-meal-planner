@@ -1922,6 +1922,28 @@
       "notes": "2026-12-09晚餐实际吃完后修正。卤鸡腿2个带骨151.6g，估245kcal/P28g/F14g/C1g；卤蛋46.8g，估65kcal/P6g/F4g/C1g；炒圆白菜133.5g，估85kcal/P2g/F6g/C6g；米饭连盒吃前282.9g，吃后盒及残余22.7g，实际摄入米饭260.2g（差重法，无需估盒重），估302kcal/P6.7g/F1.1g/C67g。合计称重592.1g（鸡腿含骨），整餐估697kcal、蛋白质42.7g、脂肪25.1g、碳水75g。鸡腿骨头、外卖油量和少量残余食物会带来误差，数值为估算。",
       "fiberEstimated": true,
       "fiberSource": "未估算，0为占位"
+    },
+    {
+      "id": "takeout-combo-20261210-shaxian-double-drumstick-egg-potato-cabbage",
+      "name": "沙县双鸡腿卤蛋土豆丝圆白菜饭（2026-12-10）",
+      "brand": "沙县小吃",
+      "category": "外卖",
+      "kcal": 126.1277,
+      "protein": 7.8298,
+      "fat": 4.766,
+      "carbs": 12.9362,
+      "sodium": null,
+      "fiber": 0,
+      "weightMode": "按整份实吃记录（鸡腿含骨）",
+      "flavor": "卤鸡腿、卤蛋、炒土豆丝、炒圆白菜、米饭",
+      "edibleRatio": 1,
+      "nutritionBasis": "edible",
+      "unitGrams": 587.5,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-10午餐。卤鸡腿2个带骨173.9g，估280kcal/P32g/F16g/C1g；卤蛋47.3g，估70kcal/P6g/F5g/C1g；炒土豆丝48.4g，估60kcal/P1g/F3g/C7g；炒圆白菜75.3g，估50kcal/P1g/F3g/C5g；米饭连盒吃前341.9g，吃后盒及残饭99.3g，实际吃掉242.6g，估281kcal/P6g/F1g/C62g。整餐称重合计588.5g（鸡腿带骨），估741kcal、蛋白质46g、脂肪28g、碳水76g。鸡腿可食部分及外卖用油不确定，实际热量可能约650-850kcal。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算，0为占位"
     }
   ],
   "priceDefaults": [
