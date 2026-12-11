@@ -1989,6 +1989,28 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-11午餐照片实称：米饭连菜汤及餐盒430.6g，空盒30.0g，实际米饭菜汤400.6g（估熟饭320g、菜汤80g）；辣椒炒肉145.7g；番茄炒蛋158.6g。合计实际食物及汤汁704.9g。估米饭371kcal/P8/F1/C83、菜汤45kcal/P1/F4/C3、辣椒炒肉235kcal/P16/F16/C7、番茄炒蛋170kcal/P10/F11/C9；总计约821kcal（按整份录入820kcal）、蛋白质35g、脂肪32g、碳水102g；合理范围730～950kcal。菜汤油脂已计入，不应重复加算；炒菜油量、米饭含汤比例未知，非实测营养。",
       "fiberEstimated": true,
       "fiberSource": "未知，0仅为占位"
+    },
+    {
+      "id": "takeout-combo-20261211-dinner-shaxian-double-drumstick-egg-cabbage-rice",
+      "name": "沙县双卤鸡腿卤蛋包菜饭（2026-12-11晚餐）",
+      "brand": "沙县外卖（店名待补）",
+      "category": "外卖",
+      "kcal": 125.8767,
+      "protein": 8.1211,
+      "fat": 4.9834,
+      "carbs": 11.997,
+      "sodium": null,
+      "fiber": 0,
+      "weightMode": "整份按1份计；鸡腿带骨称重，米饭按用户确认实际摄入200g",
+      "flavor": "卤鸡腿2个＋卤蛋1个＋炒包菜＋米饭",
+      "edibleRatio": 1,
+      "nutritionBasis": "edible",
+      "unitGrams": 541.8,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-11晚餐照片实称：卤鸡腿2个带骨162.2g（约265kcal/P31g），卤蛋45.7g（约65kcal/P5g），炒包菜133.9g（约120kcal/P3g），米饭照片称重207.9g含碗，用户明确指定实际食用熟米饭200g（约232kcal/P5g）。整份估算682kcal、蛋白质44g、脂肪约27g、碳水约65g；实际外卖用油、鸡腿骨重等导致误差。合计称重541.8g包含鸡腿骨，非净可食重量。未计额外低脂轻肠或蛋白粉，若实际食用需另行记录。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算，0为占位"
     }
   ],
   "priceDefaults": [
