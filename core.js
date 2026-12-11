@@ -43,7 +43,7 @@
     food.fiberEstimated = fiber.estimated;
     return validateFood(food);
   }
-  const counted = (f) => f.countMode === true || f.id === "reference-usda-01123";
+  const counted = (f) => f.countMode === true || f.id === "reference-usda-01123" || f.id === "photo-20261115-low-fat-sausage-original";
   const portionStep = (r) => counted(r.food) ? r.food.unitGrams : r.step;
   function validateFood(f) {
     if (

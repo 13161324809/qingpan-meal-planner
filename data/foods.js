@@ -780,7 +780,7 @@ globalThis.QingpanBuiltinFoods = {
       "nutritionBasis": "edible",
       "unitGrams": 130,
       "price": 3.076923076923077,
-      "notes": "按用户2026-11-15商品详情截图录入：每100g能量462kJ、蛋白质16.4g、脂肪2.6g、碳水5.1g、钠522mg；每根130g。商品页面数据，实物标签请核对。膳食纤维未标注，按用户要求暂填0，不代表实测为0。",
+      "notes": "按用户2026-11-15商品详情截图录入：每100g能量462kJ、蛋白质16.4g、脂肪2.6g、碳水5.1g、钠522mg；每根约130g，按一根计量。商品页面数据，实物标签请核对。膳食纤维未标注，按用户要求暂填0，不代表实测为0。",
       "purchase": {
         "amount": 20,
         "quantity": 650,
@@ -790,7 +790,9 @@ globalThis.QingpanBuiltinFoods = {
         "estimated": false,
         "note": "用户提供购买价：20元/650g，约5根×130g。"
       },
-      "fiberEstimated": true
+      "fiberEstimated": true,
+      "countMode": true,
+      "unitLabel": "根"
     },
     {
       "id": "meituan-takeout-20261125-01",
@@ -1904,23 +1906,23 @@ globalThis.QingpanBuiltinFoods = {
     },
     {
       "id": "takeout-combo-20261209-shaxian-double-drumstick-egg-cabbage",
-      "name": "沙县双鸡腿卤蛋圆白菜饭（2026-12-09）",
+      "name": "沙县双鸡腿卤蛋圆白菜饭（2026-12-09，预估）",
       "brand": "沙县小吃",
       "category": "外卖",
-      "kcal": 117.7166,
-      "protein": 7.2116,
-      "fat": 4.2391,
-      "carbs": 12.6668,
+      "kcal": 117.7408,
+      "protein": 7.4363,
+      "fat": 4.4263,
+      "carbs": 12.0397,
       "sodium": null,
       "fiber": 0,
-      "weightMode": "按整份实吃记录（鸡腿含骨）",
+      "weightMode": "按整份估算（米饭盒重暂估50g；鸡腿含骨）",
       "flavor": "卤鸡腿、卤蛋、炒圆白菜、米饭",
       "edibleRatio": 1,
       "nutritionBasis": "edible",
-      "unitGrams": 592.1,
+      "unitGrams": 564.8,
       "countMode": true,
       "price": null,
-      "notes": "2026-12-09晚餐实际吃完后修正。卤鸡腿2个带骨151.6g，估245kcal/P28g/F14g/C1g；卤蛋46.8g，估65kcal/P6g/F4g/C1g；炒圆白菜133.5g，估85kcal/P2g/F6g/C6g；米饭连盒吃前282.9g，吃后盒及残余22.7g，实际摄入米饭260.2g（差重法，无需估盒重），估302kcal/P6.7g/F1.1g/C67g。合计称重592.1g（鸡腿含骨），整餐估697kcal、蛋白质42.7g、脂肪25.1g、碳水75g。鸡腿骨头、外卖油量和少量残余食物会带来误差，数值为估算。",
+      "notes": "2026-12-09晚餐，尚未确认吃完后的实际摄入，暂按全部吃完预估。卤鸡腿2个带骨151.6g，估245kcal/P28g/F14g/C1g；卤蛋46.8g，估65kcal/P6g/F4g/C1g；炒圆白菜133.5g，估85kcal/P2g/F6g/C6g；米饭连盒282.9g，暂扣预估盒重50g，熟米饭232.9g，估270kcal/P6g/F1g/C60g。暂计整份称重564.8g（鸡腿含骨、米饭净重暂估），合计665kcal/P42g/F25g/C68g。等用户提供剩余米饭连盒重量后更新本条，避免重复新增；菜油和骨头造成估算误差。",
       "fiberEstimated": true,
       "fiberSource": "未估算，0为占位"
     },

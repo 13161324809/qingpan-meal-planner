@@ -76,9 +76,9 @@ test("自带JSON与离线脚本一致，营养数据经过校验，缺失值保�
   const missing = catalog.foods.filter((f) =>
     C.keys.some((k) => f[k] === null),
   );
-  assert.equal(missing.filter(f=>!f.id.startsWith('meituan-takeout-')).length, 4);
-  const takeout=catalog.foods.filter(f=>f.id.startsWith('meituan-takeout-'));
-  assert.equal(takeout.length,27);
+  assert.equal(missing.filter(f=>!f.category.startsWith('外卖')).length, 4);
+  const takeout=catalog.foods.filter(f=>f.category.startsWith('外卖'));
+  assert.equal(takeout.length,34);
   for(const f of takeout) {
     assert.equal(f.sodium,null);
     assert.equal(f.fiber,0);

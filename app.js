@@ -305,10 +305,10 @@
   function picker() {
     return (
       filteredFoods()
-        .filter((f) => !day().plan.some((r) => productId(r.food.id) === productId(f.id)))
+        .filter((f) => search.trim() || !day().plan.some((r) => productId(r.food.id) === productId(f.id)))
         .map(
           (f) =>
-            `<div class="pick-item"><div><div class="food-name">${esc(f.name)} <small>${esc(f.brand)}</small></div><div class="food-meta">${f.kcal === null ? "能量未知" : fmt(f.kcal) + " kcal /100g营养标示"} · ${esc(f.weightMode)}</div>${f.isComposite ? `<div class="food-meta combo-cost">${esc(purchaseText(f))}</div>` : ""}</div><button data-action="add-food" data-id="${esc(f.id)}">＋ 选用</button></div>`,
+            `<div class="pick-item"><div><div class="food-name">${esc(f.name)} <small>${esc(f.brand)}</small></div><div class="food-meta">${f.kcal === null ? "能量未知" : fmt(f.kcal) + " kcal /100g营养标示"} · ${esc(f.weightMode)}</div>${f.isComposite ? `<div class="food-meta combo-cost">${esc(purchaseText(f))}</div>` : ""}</div>${day().plan.some((r) => productId(r.food.id) === productId(f.id)) ? '<button disabled>已选用，请在下方调整数量</button>' : `<button data-action="add-food" data-id="${esc(f.id)}">＋ 选用</button>`}</div>`,
         )
         .join("") ||
       empty(
@@ -322,12 +322,12 @@
   }
   function countControls(r, actual) {
     const n = r.grams / r.food.unitGrams;
-    const unit = r.food.isComposite ? "份" : "个";
-    return `<div class="count-controls"><button type="button" aria-label="减少一${unit}${esc(r.food.name)}" data-action="count-minus" data-id="${esc(r.id)}" data-actual="${actual}">−</button><input aria-label="${esc(r.food.name)}${unit}数" type="number" min="0" max="${Math.floor(10000 / r.food.unitGrams)}" step="1" value="${n}" data-row="${esc(r.id)}" data-field="count" data-actual="${actual}"><span>${unit}</span><button type="button" aria-label="增加一${unit}${esc(r.food.name)}" data-action="count-plus" data-id="${esc(r.id)}" data-actual="${actual}">＋</button></div><small>${r.food.isComposite ? "每份配方 " + fmt(r.food.unitGrams) + "g" : "每个可食 " + fmt(r.food.unitGrams) + "g（估算，可编辑校准）"}<br>共 ${fmt(r.grams)}g</small>`;
+    const unit = r.food.isComposite ? "份" : (r.food.unitLabel || "个");
+    return `<div class="count-controls"><button type="button" aria-label="减少一${unit}${esc(r.food.name)}" data-action="count-minus" data-id="${esc(r.id)}" data-actual="${actual}">−</button><input aria-label="${esc(r.food.name)}${unit}数" type="number" min="0" max="${Math.floor(10000 / r.food.unitGrams)}" step="1" value="${n}" data-row="${esc(r.id)}" data-field="count" data-actual="${actual}"><span>${unit}</span><button type="button" aria-label="增加一${unit}${esc(r.food.name)}" data-action="count-plus" data-id="${esc(r.id)}" data-actual="${actual}">＋</button></div><small>${r.food.isComposite ? "每份配方 " + fmt(r.food.unitGrams) + "g" : `每${unit}约 ${fmt(r.food.unitGrams)}g`}<br>共 ${fmt(r.grams)}g</small>`;
   }
   function countRange(r) {
     if (r.food.isComposite) return '<div class="constraints">整体份数固定，不拆分原料，不参与自动调整</div>';
-    const unit = r.food.isComposite ? "份" : "个";
+    const unit = r.food.isComposite ? "份" : (r.food.unitLabel || "个");
     return `<div class="constraints"><label>数量范围 <input aria-label="最少个数" type="number" min="0" step="1" value="${Math.ceil(r.min / r.food.unitGrams)}" data-row="${esc(r.id)}" data-field="minCount">—<input aria-label="最多个数" type="number" min="0" step="1" value="${Math.floor(r.max / r.food.unitGrams)}" data-row="${esc(r.id)}" data-field="maxCount"> ${unit}</label><span>自动计算按整数${unit}</span><label class="fixed"><input type="checkbox" ${r.fixed ? "checked" : ""} data-row="${esc(r.id)}" data-field="fixed"> 固定数量</label></div>`;
   }
   function changeCount(el, delta) {

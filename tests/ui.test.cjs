@@ -110,6 +110,23 @@ function click(t, s) {
   assert.ok(t.$(s), `Missing element ${s}`);
   t.$(s).click();
 }
+test("搜索能找到已选且数量为零的食物，并提示调整数量", options, () => {
+  const t = setup(undefined, true);
+  try {
+    const id = 'meituan-takeout-20261125-03';
+    click(t, `[data-action="add-food"][data-id="${id}"]`);
+    const input = t.$('input[data-field="count"]');
+    change(t, input, '0');
+    assert.equal(t.state().days[Object.keys(t.state().days)[0]].plan[0].grams, 0);
+    const search = t.$('#search');
+    search.value = '滑蛋';
+    search.dispatchEvent(new t.w.Event('input', { bubbles: true }));
+    assert.match(t.$('#picker').textContent, /滑蛋虾仁/);
+    assert.match(t.$('#picker').textContent, /滑蛋牛肉/);
+    assert.match(t.$('#picker button:disabled').textContent, /已选用/);
+    assert.equal(t.$(`#picker [data-action="add-food"][data-id="${id}"]`), null);
+  } finally { t.close(); }
+});
 function submit(t, s) {
   t.$(s).dispatchEvent(
     new t.w.Event("submit", { bubbles: true, cancelable: true }),
