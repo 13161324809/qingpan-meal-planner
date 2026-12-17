@@ -2034,6 +2034,28 @@
       "notes": "2026-12-16午餐。照片称重：双卤鸡腿带骨167.6g（估算可食肉110～125g）、卤蛋44.2g、炒包菜78.6g、炒土豆丝33.2g、熟米饭净重200g。整份523.6g；估算687kcal、蛋白质43.3g、脂肪27g、碳水68g。鸡腿带骨但按可食部分估算营养；炒菜油及卤汁有误差，整餐约620～780kcal。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "fruit-red-dragon-fruit-flesh-estimated",
+      "name": "红心火龙果（去皮果肉）",
+      "brand": "通用食材",
+      "category": "水果",
+      "kcal": 55,
+      "protein": 1.1,
+      "fat": 0.2,
+      "carbs": 12,
+      "sodium": 0,
+      "fiber": 1.8,
+      "weightMode": "去皮可食果肉重",
+      "flavor": "原味",
+      "edibleRatio": 1,
+      "nutritionBasis": "每100g可食果肉估算",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "notes": "通用估算值，品种及成熟度有差异。每100g可食果肉约55kcal，蛋白质1.1g、脂肪0.2g、碳水12g、膳食纤维约1.8g。仅按去皮果肉称重，若带皮称重不可直接套用。",
+      "fiberEstimated": true,
+      "fiberSource": "通用参考估算"
     }
   ],
   "priceDefaults": [
