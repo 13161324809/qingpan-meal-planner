@@ -2056,6 +2056,28 @@
       "notes": "通用估算值，品种及成熟度有差异。每100g可食果肉约55kcal，蛋白质1.1g、脂肪0.2g、碳水12g、膳食纤维约1.8g。仅按去皮果肉称重，若带皮称重不可直接套用。",
       "fiberEstimated": true,
       "fiberSource": "通用参考估算"
+    },
+    {
+      "id": "takeout-combo-20261217-lunch-pepper-pork-tomato-egg-rice-sauce",
+      "name": "辣椒炒肉番茄炒蛋菜汤拌饭（2026-12-17午餐）",
+      "brand": "外卖（估算）",
+      "category": "外卖套餐",
+      "kcal": 145.18187619655393,
+      "protein": 4.9457562220804085,
+      "fat": 5.583918315252075,
+      "carbs": 18.825781748564136,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "整份实际食用重量（估算）",
+      "flavor": "家常炒菜",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份套餐营养估算，折算每100g",
+      "unitGrams": 626.8,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-17午餐照片：辣椒炒肉139.1g，番茄炒蛋115.7g；米饭连碗427.1g，空碗44.7g，剩饭约10g，米饭和菜汤实际吃下约372g。整餐约626.8g，估算910kcal、蛋白质31g、脂肪35g、碳水118g；因菜汤及炒菜油量不确定，实际可能约800～1050kcal。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算"
     }
   ],
   "priceDefaults": [
