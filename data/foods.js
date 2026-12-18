@@ -2079,6 +2079,28 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-17午餐照片：辣椒炒肉139.1g，番茄炒蛋115.7g；米饭连碗427.1g，空碗44.7g，剩饭约10g，米饭和菜汤实际吃下约372g。整餐约626.8g，估算910kcal、蛋白质31g、脂肪35g、碳水118g；因菜汤及炒菜油量不确定，实际可能约800～1050kcal。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "takeout-combo-20261218-lunch-yellow-braised-chicken-enoki-rice",
+      "name": "黄焖鸡金针菇香菇青椒米饭（2026-12-18午餐）",
+      "brand": "黄焖鸡外卖（估算）",
+      "category": "外卖套餐",
+      "kcal": 162.73393002441006,
+      "protein": 7.729861676159477,
+      "fat": 7.729861676159477,
+      "carbs": 15.459723352318955,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "整份估算可食重量（鸡肉可食部分未实称）",
+      "flavor": "黄焖鸡",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份保守估算折算每100g",
+      "unitGrams": 491.6000000000001,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-18午餐。熟米饭吃下372.5-115.7=256.8g；金针菇85.4g、香菇8.3g、青椒11.1g均吃完；鸡肉可食部分约110～150g，折算重量暂取130g。鸡骨头及残肉44.8g未食；剩余油汤连盒225.1g，汤汁基本没喝，附着于菜肉米饭的油汤仍计入。整份为保守估算800kcal、蛋白质38g、脂肪38g、碳水76g。unitGrams约491.6g是估算食用重量，不是整餐直接秤重；油量及鸡肉实际可食重有误差。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算"
     }
   ],
   "priceDefaults": [
