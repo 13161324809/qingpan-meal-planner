@@ -2101,6 +2101,28 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-18午餐。熟米饭吃下372.5-115.7=256.8g；金针菇85.4g、香菇8.3g、青椒11.1g均吃完；鸡肉可食部分约110～150g，折算重量暂取130g。鸡骨头及残肉44.8g未食；剩余油汤连盒225.1g，汤汁基本没喝，附着于菜肉米饭的油汤仍计入。整份为保守估算800kcal、蛋白质38g、脂肪38g、碳水76g。unitGrams约491.6g是估算食用重量，不是整餐直接秤重；油量及鸡肉实际可食重有误差。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "homemade-combo-20261219-lunch-chicken-cabbage-tomato-egg-rice",
+      "name": "白菜炒鸡胸肉＋西红柿炒鸡蛋＋米饭（2026-12-19午餐）",
+      "brand": "家常菜（估算）",
+      "category": "家常套餐",
+      "kcal": 142.85714285714286,
+      "protein": 10.317460317460316,
+      "fat": 5.555555555555555,
+      "carbs": 12.857142857142856,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "整份实际盛出熟重",
+      "flavor": "家常炒菜",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份保守估算折算每100g",
+      "unitGrams": 630,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-19午餐已吃：白菜炒鸡胸肉250g＋西红柿炒鸡蛋180g＋熟米饭200g，共630g。鸡胸肉白菜整盘：生鸡胸肉540g、白菜生重未知、食用油19.6g、带盘956g、空盘418g、熟菜净重538g；西红柿鸡蛋整盘：去壳鸡蛋206g、去皮番茄3个（生重未知）、食用油32g、带盘842g、空盘294g、熟菜净重548g。按实际吃下份量保守记900kcal、蛋白质约65g、脂肪约35g、碳水约81g（后三项为粗估，并非精确称得）。因白菜和番茄生重缺失、夹菜比例与油汤分布未知，营养数据有较大误差；不是整盘全部吃掉。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算"
     }
   ],
   "priceDefaults": [
