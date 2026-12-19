@@ -27,3 +27,8 @@
 
 GitHub Contents API说明：https://docs.github.com/en/rest/repos/contents
 令牌说明：https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens
+
+
+## 移动端使用同一仓库
+
+如采用同仓模式，适用 [移动端协议](../mobile/CONTRACT.md)。仅限私有仓库，使用独立 personal-sync 分支，文件名 personal-data.json。先按用户授权初始化该分支。原有独立私有库可以继续沿用，不要跨库覆盖已有数据。

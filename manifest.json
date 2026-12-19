@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "qingpan",
+  "kind": "meal_planner",
+  "name": "轻盘",
+  "contract": "mobile/CONTRACT.md",
+  "catalog": "data/foods.json",
+  "private_state": {
+    "enabled_by_default": false,
+    "required_visibility": "private",
+    "branch": "personal-sync",
+    "path": "personal-data.json",
+    "version": 1,
+    "conflict_policy": "compare_blob_sha"
+  },
+  "example": "mobile/empty-state.json",
+  "validator": "mobile/check.cjs"
+}

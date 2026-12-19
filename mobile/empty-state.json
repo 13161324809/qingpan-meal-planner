@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "foods": [],
+  "builtinFoodsSeen": [],
+  "profiles": [
+    {
+      "id": "default",
+      "name": "我的减脂目标",
+      "kcal": 1700,
+      "protein": 130,
+      "fat": 50,
+      "carbs": 182.5,
+      "autoCarbs": true,
+      "enforceSodium": false,
+      "sodium": 2000,
+      "energyTolerance": 5,
+      "fatTolerance": 10,
+      "carbTolerance": 20
+    }
+  ],
+  "activeProfile": "default",
+  "meals": [
+    "全天"
+  ],
+  "templates": [],
+  "days": {},
+  "weights": {}
+}
