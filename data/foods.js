@@ -2123,6 +2123,26 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-19午餐已吃：白菜炒鸡胸肉250g＋西红柿炒鸡蛋180g＋熟米饭200g，共630g。鸡胸肉白菜整盘：生鸡胸肉540g、白菜生重未知、食用油19.6g、带盘956g、空盘418g、熟菜净重538g；西红柿鸡蛋整盘：去壳鸡蛋206g、去皮番茄3个（生重未知）、食用油32g、带盘842g、空盘294g、熟菜净重548g。按实际吃下份量保守记900kcal、蛋白质约65g、脂肪约35g、碳水约81g（后三项为粗估，并非精确称得）。因白菜和番茄生重缺失、夹菜比例与油汤分布未知，营养数据有较大误差；不是整盘全部吃掉。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "homemade-combo-20261219-dinner-chicken-cabbage-tomato-egg-sausage-whey-rice",
+      "name": "白菜鸡胸肉＋番茄炒蛋＋低脂轻肠＋蛋白粉＋米饭（2026-12-19晚餐计划）",
+      "brand": "家常菜＋嗨食兽低脂轻肠＋乳清蛋白粉",
+      "category": "家常套餐",
+      "kcal": 138.39999999999998,
+      "protein": 11.200000000000001,
+      "fat": 3.8,
+      "carbs": 13,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "计划食用重量（尚未确认实际吃下）",
+      "flavor": "家常晚餐",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份估算折算每100g",
+      "unitGrams": 500,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-19晚餐计划，尚未确认实际食用：白菜炒鸡胸肉80g、西红柿炒鸡蛋100g、嗨食兽低脂轻肠130g、乳清蛋白粉20g、熟米饭170g，合计500g。晚餐约692kcal；蛋白质、脂肪、碳水为粗估。白菜鸡胸肉和番茄炒蛋按午餐同锅剩菜估算，原料重量不完整、肉菜油分布不均；如实际吃下不同，请调整。午餐另记900kcal，预计全天1592kcal。"
     }
   ],
   "priceDefaults": [
