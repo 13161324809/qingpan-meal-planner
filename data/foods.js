@@ -2165,6 +2165,28 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-21午餐。熟米饭吃下418.0-151.6=266.4g（两次均连同一盒称重）；夹出鸡肉208.3g，已去皮重，扣除鸡骨头46g后可食鸡肉约162.3g（有带皮也有不带皮）；金针菇83.1g，已去皮重；青椒等配菜少量。黄焖鸡整碗带汤称545.9g，不作为摄入量。未泡饭、不喝剩余汤汁，但计入米饭、鸡肉和配菜附着的少量油汤。估算整餐800kcal、蛋白质42g、脂肪34g、碳水85g；可食净重511.8g为已知食材重量之和，不含未称重的青椒及附着酱汁，故每100g为套餐折算值，误差较大。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "haitian-scallion-oil-noodle-sauce-chicken-mushroom-200g",
+      "name": "海天葱油拌面酱（松茸鸡肉味）",
+      "brand": "海天",
+      "category": "调味酱",
+      "kcal": 375.23900573613764,
+      "protein": 8,
+      "fat": 30,
+      "carbs": 19,
+      "sodium": 4060,
+      "fiber": null,
+      "weightMode": "按酱料实际使用克数",
+      "flavor": "松茸鸡肉味",
+      "edibleRatio": 1,
+      "nutritionBasis": "包装营养标签每10g折算每100g",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "notes": "产品净含量200g（另赠15g，依包装正面）；营养标签每10g：能量157kJ，蛋白质0.8g，脂肪3.0g，碳水化合物1.9g，钠406mg。每100g能量约375.2kcal；录入的是葱油拌面酱本身，不包括面条；实际食用按所加酱料克数计算。",
+      "fiberEstimated": false,
+      "fiberSource": "标签未标注"
     }
   ],
   "priceDefaults": [
