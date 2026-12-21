@@ -76,7 +76,18 @@ test("精简后的自带目录与离线脚本一致，外卖编号只保留在�
   const retired = new Set(catalog.retiredFoodIds);
   assert.equal(retired.size, catalog.retiredFoodIds.length);
   assert.ok(catalog.foods.every(f => !f.category.startsWith("外卖") && !retired.has(f.id)));
+  assert.ok(catalog.foods.filter(f => f.category === "今日外卖").every(f => f.catalogScope === "current-takeout" && C.counted(f)));
   assert.equal(catalog.foods.find(f => f.id === "haitian-scallion-oil-noodle-sauce-chicken-mushroom-200g").category, "调味品");
+});
+test("手机同步新外卖估算时移除上一批，已选记录保留原热量", () => {
+  const current = {...catalog.foods[0], id:"takeout-current", name:"同名套餐", category:"今日外卖", catalogScope:"current-takeout", kcal:120};
+  const replacement = {...current, id:"takeout-next", kcal:160};
+  const state = C.installBuiltinFoods(C.initialState(), {...catalog, foods:[current]}).state;
+  const row = {id:"selected", food:C.clone(current), meal:"全天", grams:100, min:0, max:500, step:1, fixed:true};
+  state.days["2026-12-21"] = {meals:state.meals, target:state.profiles[0], plan:[row], actual:[]};
+  const next = C.installBuiltinFoods(state, {...catalog, foods:[replacement], retiredFoodIds:[...catalog.retiredFoodIds,current.id]}).state;
+  assert.deepEqual(next.foods.map(f => f.id), [replacement.id]);
+  assert.equal(C.totals(next.days["2026-12-21"].plan).kcal, 120);
 });
 test("公共目录停用旧外卖时，保留计划、实际、套餐快照和个人食物", () => {
   const state = C.initialState();

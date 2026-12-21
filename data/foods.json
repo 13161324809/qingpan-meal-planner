@@ -1121,6 +1121,26 @@
       "notes": "产品净含量200g（另赠15g，依包装正面）；营养标签每10g：能量157kJ，蛋白质0.8g，脂肪3.0g，碳水化合物1.9g，钠406mg。每100g能量约375.2kcal；录入的是葱油拌面酱本身，不包括面条；实际食用按所加酱料克数计算。",
       "fiberEstimated": false,
       "fiberSource": "标签未标注"
+    },
+    {
+      "id": "current-takeout-yellow-braised-chicken-enoki-rice-01",
+      "name": "黄焖鸡金针菇米饭（本单估算）",
+      "brand": "",
+      "category": "今日外卖",
+      "kcal": 156.3110590074248,
+      "protein": 8.206330597889803,
+      "fat": 6.643220007815554,
+      "carbs": 16.608050019538883,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "估算每份可食净重",
+      "unitGrams": 511.79999999999995,
+      "unitLabel": "份",
+      "countMode": true,
+      "price": null,
+      "catalogScope": "current-takeout",
+      "nutritionBasis": "整份估算折算每100克",
+      "notes": "按本单可食净重估算，供配餐选用。换一单时重新估算。"
     }
   ],
   "priceDefaults": [
