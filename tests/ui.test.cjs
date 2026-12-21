@@ -113,16 +113,16 @@ function click(t, s) {
 test("搜索能找到已选且数量为零的食物，并提示调整数量", options, () => {
   const t = setup(undefined, true);
   try {
-    const id = 'meituan-takeout-20261125-03';
+    const id = 'reference-usda-01123';
     click(t, `[data-action="add-food"][data-id="${id}"]`);
     const input = t.$('input[data-field="count"]');
     change(t, input, '0');
     assert.equal(t.state().days[Object.keys(t.state().days)[0]].plan[0].grams, 0);
     const search = t.$('#search');
-    search.value = '滑蛋';
+    search.value = '鸡蛋';
     search.dispatchEvent(new t.w.Event('input', { bubbles: true }));
-    assert.match(t.$('#picker').textContent, /滑蛋虾仁/);
-    assert.match(t.$('#picker').textContent, /滑蛋牛肉/);
+    assert.match(t.$('#picker').textContent, /鸡蛋（去壳全蛋，生）/);
+    assert.match(t.$('#picker').textContent, /鸡蛋原味挂面/);
     assert.match(t.$('#picker button:disabled').textContent, /已选用/);
     assert.equal(t.$(`#picker [data-action="add-food"][data-id="${id}"]`), null);
   } finally { t.close(); }
@@ -142,6 +142,23 @@ async function route(t, s) {
   t.w.location.hash = s;
   await tick();
 }
+test("DOM：同名外卖按每单热量分别保存到实际饮食", options, async () => {
+  const t = setup(undefined, true);
+  try {
+    await route(t, "records");
+    for (const kcal of ["620", "710"]) {
+      const form = t.$("#takeout-form");
+      form.elements.name.value = "同名外卖";
+      form.elements.kcal.value = kcal;
+      submit(t, "#takeout-form");
+    }
+    const state = t.state();
+    const day = Object.values(state.days).find(d => d.actual.length);
+    assert.deepEqual(day.actual.map(row => row.food.kcal), [620, 710]);
+    assert.equal(day.plan.length, 0);
+    assert.ok(!state.foods.some(food => food.name === "同名外卖"));
+  } finally { t.close(); }
+});
 function fixture() {
   const s = C.initialState(),
     f = {
