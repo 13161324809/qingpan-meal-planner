@@ -5,10 +5,8 @@ const root = __dirname,
 const catalog = JSON.parse(
   fs.readFileSync(path.join(root, "data/foods.json"), "utf8"),
 );
-require("./core.js").mergeFoodPack(
-  require("./core.js").initialState(),
-  catalog,
-);
+const core = require("./core.js");
+core.installBuiltinFoods(core.initialState(), catalog);
 fs.writeFileSync(
   path.join(root, "data/foods.js"),
   "// Generated from data/foods.json by build.cjs; edit the JSON source.\n" +

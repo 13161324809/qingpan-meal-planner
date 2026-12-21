@@ -28,7 +28,7 @@
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   };
   const KEY = "qingpan.v1",
-    categories = ["肉类", "鱼类", "主食", "蔬菜", "蛋奶", "饮品", "水果", "坚果", "调味品", "油脂", "外卖", "其他"];
+    categories = ["主食", "肉鱼海鲜", "蛋奶", "蔬菜", "水果", "豆类坚果", "调味品", "油脂", "方便食品", "营养补充", "家常套餐"];
   const builtinFoods = globalThis.QingpanBuiltinFoods || null;
   const localServer = globalThis.QingpanLocalServer === true;
   let cloudConfig = null, cloudToken = "", cloudStore = null, cloudConnected = false, cloudDirty = false, cloudWorking = false, cloudMessage = "";
@@ -292,6 +292,7 @@
     return [...new Set([...categories, ...state.foods.map((f) => f.category).filter(Boolean)])];
   }
   function filters() {
+    if (category !== "全部" && !foodCategories().includes(category)) category = "全部";
     const foodActions =
       page === "foods"
         ? '<button data-action="import">导入食物包</button><button data-action="export-foods">导出食物库</button>' +
@@ -323,6 +324,7 @@
   function countControls(r, actual) {
     const n = r.grams / r.food.unitGrams;
     const unit = r.food.isComposite ? "份" : (r.food.unitLabel || "个");
+    if (r.food.unweighedTakeout) return "<small>1 份 · 整单估算</small>";
     return `<div class="count-controls"><button type="button" aria-label="减少一${unit}${esc(r.food.name)}" data-action="count-minus" data-id="${esc(r.id)}" data-actual="${actual}">−</button><input aria-label="${esc(r.food.name)}${unit}数" type="number" min="0" max="${Math.floor(10000 / r.food.unitGrams)}" step="1" value="${n}" data-row="${esc(r.id)}" data-field="count" data-actual="${actual}"><span>${unit}</span><button type="button" aria-label="增加一${unit}${esc(r.food.name)}" data-action="count-plus" data-id="${esc(r.id)}" data-actual="${actual}">＋</button></div><small>${r.food.isComposite ? "每份配方 " + fmt(r.food.unitGrams) + "g" : `每${unit}约 ${fmt(r.food.unitGrams)}g`}<br>共 ${fmt(r.grams)}g</small>`;
   }
   function countRange(r) {
@@ -424,6 +426,18 @@
         .join("")}</div>`
     );
   }
+  function takeoutForm() {
+    return `<details><summary>＋ 记一单外卖</summary>
+      <form id="takeout-form" class="form-grid">
+        <label>外卖名称<input name="name" required maxlength="100"></label>
+        <label>这单实际吃下的热量（千卡）<input name="kcal" type="number" min="0" step="any" required></label>
+        <label>可食重量（克，可留空）<input name="grams" type="number" min="0" max="10000" step="any"></label>
+        <label>蛋白质（克，可留空）<input name="protein" type="number" min="0" step="any"></label>
+        <label>脂肪（克，可留空）<input name="fat" type="number" min="0" step="any"></label>
+        <label>碳水（克，可留空）<input name="carbs" type="number" min="0" step="any"></label>
+        <button type="submit" class="primary">保存到实际饮食</button>
+      </form></details>`;
+  }
   function records() {
     const d = day();
     return (
@@ -443,7 +457,7 @@
         )
         .join(
           "",
-        )}</div><div class="layout"><section class="panel"><div class="panel-title"><h2>${esc(date)} · 实际吃了什么</h2><span class="badge">独立记录</span></div><div class="notice">今天配餐 ${fmt(C.totals(d.plan).kcal)} kcal · 实际 ${fmt(C.totals(d.actual).kcal)} kcal。实际克数可单独修改。</div>${d.actual.length ? rowsView(d.actual, true) : empty("还没有实际饮食记录", "在今天配餐页面点击“记为实际饮食”，再按真实食用量调整。")}${issuesBox(d.actual, d.target)}<div class="actions"><button data-action="go-today">编辑今天配餐</button><button class="text-button" data-action="clear-actual">清空实际记录</button></div></section><aside class="sticky">${summary(d.actual, d.target)}</aside></div>`
+        )}</div><div class="layout"><section class="panel"><div class="panel-title"><h2>${esc(date)} · 实际吃了什么</h2><span class="badge">独立记录</span></div><div class="notice">今天配餐 ${fmt(C.totals(d.plan).kcal)} kcal · 实际 ${fmt(C.totals(d.actual).kcal)} kcal。实际克数可单独修改。</div>${takeoutForm()}${d.actual.length ? rowsView(d.actual, true) : empty("还没有实际饮食记录", "在今天配餐页面点击“记为实际饮食”，再按真实食用量调整。")}${issuesBox(d.actual, d.target)}<div class="actions"><button data-action="go-today">编辑今天配餐</button><button class="text-button" data-action="clear-actual">清空实际记录</button></div></section><aside class="sticky">${summary(d.actual, d.target)}</aside></div>`
     );
   }
   function showWeightPoint(point, pinned = false) {
@@ -1301,6 +1315,25 @@
     if (e.target.id === "quick-target-form") {
       e.preventDefault();
       calculate();
+      return;
+    }
+    if (e.target.id === "takeout-form") {
+      e.preventDefault();
+      guarded(() => {
+        const d = day();
+        if (d.actual.length >= 60) throw Error("当天最多记录 60 项实际饮食");
+        const { elements } = e.target;
+        const optional = key => elements[key].value === "" ? null : elements[key].valueAsNumber;
+        const row = C.takeoutRow({
+          id:uid(), name:elements.name.value, meal:d.meals[0], kcal:elements.kcal.valueAsNumber,
+          grams:optional("grams"), protein:optional("protein"), fat:optional("fat"), carbs:optional("carbs"),
+        });
+        C.validateState({...state,days:{...state.days,[date]:{...d,actual:[...d.actual,row]}}});
+        d.actual.push(row);
+        const saved = persist();
+        render();
+        toast(saved === "local" ? "已保存到 " + date + " 的实际饮食" : saved === "file-pending" ? "已记入实际饮食，正在写入JSON文件" : saved === "cloud-pending" ? "已记入实际饮食，请点击保存到GitHub" : "保存失败：当前记录仅在页面内存，请立即导出备份");
+      });
       return;
     }
     if (e.target.id === "target-form") {

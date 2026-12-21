@@ -7,11 +7,11 @@ const catalog = JSON.parse(
   fs.readFileSync(require.resolve("../data/foods.json"), "utf8"),
 );
 
-test("既有图片核对的坚果纤维8.2与截图零值保留，未标示的暂0有标记", () => {
+test("保留食品标签的膳食纤维标记，未知值可保留为空", () => {
   assert.equal(catalog.foods.find(f=>f.id==='photo-20261111-nuts').fiber,8.2);
   assert.equal(catalog.foods.find(f=>f.id==='photo-20261111-meatballs').fiberEstimated,false);
   assert.equal(catalog.foods.find(f=>f.id==='photo-20261112-pitted-grey-dates').fiberEstimated,false);
-  assert.ok(catalog.foods.every(f=>typeof f.fiber==='number' && f.fiber>=0));
+  assert.ok(catalog.foods.every(f=>f.fiber===null || (typeof f.fiber==='number' && f.fiber>=0)));
   assert.equal(catalog.foods.find(f=>f.id==='photo-20261111-whey').fiber,0);
   assert.equal(catalog.foods.find(f=>f.id==='photo-20261111-whey').fiberEstimated,true);
 });
@@ -60,7 +60,7 @@ test("用户确认的两个坚果迁移为一条，历史营养快照保持原�
   assert.equal(state.foods.length, catalog.foods.length + 1);
   assert.equal(C.installBuiltinFoods(result.state, catalog).changed, false);
 });
-test("自带JSON与离线脚本一致，营养数据经过校验，缺失值保留未知", () => {
+test("精简后的自带目录与离线脚本一致，外卖编号只保留在停用清单中", () => {
   const ctx = {};
   vm.createContext(ctx);
   vm.runInContext(
@@ -72,20 +72,46 @@ test("自带JSON与离线脚本一致，营养数据经过校验，缺失值保�
     JSON.stringify(catalog),
   );
   catalog.foods.forEach(C.validateFood);
-  assert.equal(catalog.foods.length, catalog.foods.length);
-  const missing = catalog.foods.filter((f) =>
-    C.keys.some((k) => f[k] === null),
-  );
-  assert.equal(missing.filter(f=>!f.category.startsWith('外卖')).length, 4);
-  const takeout=catalog.foods.filter(f=>f.category.startsWith('外卖'));
-  assert.equal(takeout.length,34);
-  for(const f of takeout) {
-    assert.equal(f.sodium,null);
-    assert.equal(f.fiber,0);
-    assert.equal(f.fiberEstimated,true);
-    assert.equal(f.countMode,true);
-    assert.match(f.notes,/估算/);
-  }
+  assert.ok(catalog.retiredFoodIds.length > 0);
+  const retired = new Set(catalog.retiredFoodIds);
+  assert.equal(retired.size, catalog.retiredFoodIds.length);
+  assert.ok(catalog.foods.every(f => !f.category.startsWith("外卖") && !retired.has(f.id)));
+  assert.equal(catalog.foods.find(f => f.id === "haitian-scallion-oil-noodle-sauce-chicken-mushroom-200g").category, "调味品");
+});
+test("公共目录停用旧外卖时，保留计划、实际、套餐快照和个人食物", () => {
+  const state = C.initialState();
+  const sauce = catalog.foods.find(f => f.id === "haitian-scallion-oil-noodle-sauce-chicken-mushroom-200g");
+  const takeout = {...catalog.foods[0], id:catalog.retiredFoodIds[0], name:"历史外卖测试", category:"外卖"};
+  const personal = {...takeout, id:"personal-takeout-fixture", name:"个人外卖测试"};
+  state.foods = [takeout, personal, {...sauce, category:"调味酱", price:17}];
+  const row = {id:"history", food:C.clone(takeout), meal:"全天", grams:100, min:0, max:500, step:1, fixed:true};
+  state.days["2026-12-21"] = {meals:state.meals, target:state.profiles[0], plan:[row], actual:[row]};
+  state.templates = [{id:"template", name:"历史模板", target:state.profiles[0], meals:state.meals, rows:[row]}];
+  const result = C.installBuiltinFoods(state, catalog);
+  C.validateState(result.state);
+  assert.ok(!result.state.foods.some(f => f.id === takeout.id));
+  assert.deepEqual(result.state.days, state.days);
+  assert.deepEqual(result.state.templates, state.templates);
+  assert.ok(result.state.foods.some(f => f.id === personal.id));
+  const updated = result.state.foods.find(f => f.id === sauce.id);
+  assert.equal(updated.category, "调味品");
+  assert.equal(updated.price, 17);
+  assert.ok(state.foods.some(f => f.id === takeout.id));
+  assert.equal(C.installBuiltinFoods(result.state, catalog).changed, false);
+  state.foods[2].category = "我的调料";
+  assert.equal(C.installBuiltinFoods(state, catalog).state.foods.find(f => f.id === sauce.id).category, "我的调料");
+});
+test("同名外卖各自保留整单热量，可选称重和未知宏量营养", () => {
+  const base = {name:"同名外卖", meal:"全天"};
+  const first = C.takeoutRow({...base,id:"first",kcal:620});
+  const second = C.takeoutRow({...base,id:"second",kcal:710,grams:350,protein:25});
+  assert.equal(C.totals([first]).kcal, 620);
+  assert.equal(C.totals([second]).kcal, 710);
+  assert.ok(Math.abs(C.totals([second]).protein-25) < 1e-9);
+  assert.equal(first.food.protein, null);
+  assert.equal(first.food.unweighedTakeout, true);
+  assert.equal(second.food.unweighedTakeout, false);
+  assert.throws(() => C.takeoutRow({...base,id:"bad",kcal:NaN}));
 });
 test("首次安装保留现有食物与记录；相同食物只添加一次", () => {
   const state = C.initialState();

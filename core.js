@@ -44,6 +44,22 @@
     return validateFood(food);
   }
   const counted = (f) => f.countMode === true || f.id === "reference-usda-01123" || f.id === "photo-20261115-low-fat-sausage-original";
+  function takeoutRow({id, name, meal, kcal, grams = null, protein = null, fat = null, carbs = null}) {
+    if (!name.trim()) throw Error("请填写外卖名称");
+    if (!nonneg(kcal)) throw Error("请填写这单实际吃下的热量");
+    if (grams !== null && (!number(grams) || grams <= 0 || grams > 10000))
+      throw Error("可食重量须大于 0，且不超过 10000 克");
+    // With no weighed amount, 100 is an internal basis for one entire order.
+    const portion = grams ?? 100;
+    const per100 = value => value === null ? null : value * 100 / portion;
+    const food = validateFood({
+      id, name: name.trim(), category:"外卖记录", kcal:per100(kcal),
+      protein:per100(protein), fat:per100(fat), carbs:per100(carbs), sodium:null,
+      weightMode:grams === null ? "整单估算，未称重" : "实际食用净重",
+      unitGrams:portion, countMode:true, unitLabel:"份", price:null, unweighedTakeout:grams === null,
+    });
+    return {id, food, meal, grams:portion, min:0, max:10000, fixed:true, step:1};
+  }
   const portionStep = (r) => counted(r.food) ? r.food.unitGrams : r.step;
   function validateFood(f) {
     if (
@@ -124,13 +140,19 @@
   function installBuiltinFoods(state, pack) {
     // Validate the complete catalog before touching any existing state.
     mergeFoodPack(initialState(), pack);
+    const retiredIds = pack.retiredFoodIds ?? [];
+    if (!Array.isArray(retiredIds) || retiredIds.some(id => typeof id !== "string" || !id))
+      throw Error("停用食物编号无效");
+    const retired = new Set(retiredIds);
+    if (pack.foods.some(food => retired.has(food.id)))
+      throw Error("同一食物不能同时上架和停用");
     const originalFoods = JSON.stringify(state.foods);
     state = clone(state);
     // User-confirmed duplicate product. Preserve historical nutrition snapshots.
     const aliasId = "photo-20261112-pure-nut-kernels", nutId = "photo-20261111-nuts";
     const alias = state.foods.find(f => f.id === aliasId);
     if (alias && !state.foods.some(f => f.id === nutId)) alias.id = nutId;
-    state.foods = state.foods.filter(f => f.id !== aliasId);
+    state.foods = state.foods.filter(f => f.id !== aliasId && !retired.has(f.id));
     const nut = state.foods.find(f => f.id === nutId);
     if (nut && nut.name === "高蛋白纯纯坚果（截图款）") {
       nut.name = "纯坚果仁（罐装）";
@@ -718,6 +740,7 @@
     mergeFoodPack,
     installBuiltinFoods,
     counted,
+    takeoutRow,
     portionStep,
     compositeFood,
     totals,
