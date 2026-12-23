@@ -1163,6 +1163,28 @@
       "notes": "2026-12-23午餐：煎蛋45.2g、鸡腿带骨76.6g（鸡骨18.3g，净肉58.3g）、辣椒炒肉101g（单独去皮归零，不含鸡腿）、番茄炒蛋112g。整碗连菜及饭702.6g，空碗41.2g，推算米饭连附着菜汤326.6g：702.6-41.2-45.2-76.6-101-112=326.6g。米饭有菜汤油汁，偏高估算米饭及附着汁455kcal、煎蛋110、鸡腿135、辣椒炒肉220、番茄炒蛋165，共1085kcal，保守向上取整1100kcal。蛋白质45g、脂肪48g、碳水122g为粗估；三大营养素按4/9/4换算与总热量可能略不一致。油量、菜汤和实际食材比例未知，1100kcal非严格上限。总可食净重643.1g，包含米饭中的菜汤，不包含18.3g骨头。",
       "fiberEstimated": true,
       "fiberSource": "未估算"
+    },
+    {
+      "id": "fruit-green-kiwifruit-flesh-estimated",
+      "name": "绿心猕猴桃（去皮果肉）",
+      "brand": "通用食材",
+      "category": "水果",
+      "kcal": 61,
+      "protein": 1.14,
+      "fat": 0.52,
+      "carbs": 14.66,
+      "sodium": 3,
+      "fiber": 3,
+      "weightMode": "去皮可食果肉重",
+      "flavor": "原味",
+      "edibleRatio": 1,
+      "nutritionBasis": "每100g可食果肉参考值",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "notes": "绿心猕猴桃（普通绿色果肉）通用参考：每100g约61kcal，蛋白质1.14g、脂肪0.52g、碳水14.66g、膳食纤维3g。按去皮可食果肉称重录入，非带皮整果重量；品种及成熟度存在差异。",
+      "fiberEstimated": true,
+      "fiberSource": "通用食物成分参考"
     }
   ],
   "priceDefaults": [
