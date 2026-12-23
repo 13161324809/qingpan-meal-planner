@@ -1141,6 +1141,28 @@
       "catalogScope": "current-takeout",
       "nutritionBasis": "整份估算折算每100克",
       "notes": "按本单可食净重估算，供配餐选用。换一单时重新估算。"
+    },
+    {
+      "id": "takeout-combo-20261223-lunch-pepper-pork-tomato-egg-chicken-rice",
+      "name": "辣椒炒肉＋番茄炒蛋＋鸡腿＋煎蛋＋拌菜汤米饭（2026-12-23午餐）",
+      "brand": "家常外卖组合（高估）",
+      "category": "外卖套餐",
+      "kcal": 171.0464935468823,
+      "protein": 6.997356554190638,
+      "fat": 7.463846991136681,
+      "carbs": 18.970611102472397,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "整份已食净重（米饭含附着菜汤）",
+      "flavor": "辣椒炒肉",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份偏高估算折算每100g",
+      "unitGrams": 643.1,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-23午餐：煎蛋45.2g、鸡腿带骨76.6g（鸡骨18.3g，净肉58.3g）、辣椒炒肉101g（单独去皮归零，不含鸡腿）、番茄炒蛋112g。整碗连菜及饭702.6g，空碗41.2g，推算米饭连附着菜汤326.6g：702.6-41.2-45.2-76.6-101-112=326.6g。米饭有菜汤油汁，偏高估算米饭及附着汁455kcal、煎蛋110、鸡腿135、辣椒炒肉220、番茄炒蛋165，共1085kcal，保守向上取整1100kcal。蛋白质45g、脂肪48g、碳水122g为粗估；三大营养素按4/9/4换算与总热量可能略不一致。油量、菜汤和实际食材比例未知，1100kcal非严格上限。总可食净重643.1g，包含米饭中的菜汤，不包含18.3g骨头。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算"
     }
   ],
   "priceDefaults": [
