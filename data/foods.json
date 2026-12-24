@@ -1185,6 +1185,28 @@
       "notes": "用户直接称带皮整果重量，不需去皮称重。按果肉约占整果80%估算；每100g带皮猕猴桃对应约80g果肉，热量48.8kcal、蛋白质0.912g、脂肪0.416g、碳水11.728g、膳食纤维2.4g。原每100g果肉参考61kcal、蛋白质1.14g、脂肪0.52g、碳水14.66g、纤维3g。可食率随果实大小和皮厚变化，均为估算。",
       "fiberEstimated": true,
       "fiberSource": "通用食物成分参考"
+    },
+    {
+      "id": "takeout-combo-20261224-lunch-steamed-bass-skinless-braised-drumstick-tomato-egg-rice",
+      "name": "清蒸鲈鱼＋去皮卤鸡腿＋番茄炒蛋＋米饭（2026-12-24午餐）",
+      "brand": "家常外卖组合（偏高估算）",
+      "category": "外卖套餐",
+      "kcal": 148.62681744749594,
+      "protein": 7.431340872374798,
+      "fat": 5.977382875605816,
+      "carbs": 15.347334410339256,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "整份实际食用重量（按前后差额，鱼含少量汤汁）",
+      "flavor": "清蒸鲈鱼",
+      "edibleRatio": 1,
+      "nutritionBasis": "整份偏高估算折算每100g",
+      "unitGrams": 619,
+      "countMode": true,
+      "price": null,
+      "notes": "2026-12-24午餐：清蒸鲈鱼带皮吃，前后称重174.2g-92.4g=81.8g，差额可能含汤汁；卤鸡腿原重110.4g，剩余54.1g为骨头及剥下的鸡皮，实际去皮去骨吃下56.3g；米饭333.4g-剩余97.8g=235.6g；番茄炒蛋263.8g-剩余容器18.5g=245.3g。假设前后称重容器一致且未重新归零；可食差额合计619.0g。偏高估算920kcal、蛋白质46g、脂肪37g、碳水95g；烹调油、容器去皮和汤汁均存在不确定性。",
+      "fiberEstimated": true,
+      "fiberSource": "未估算"
     }
   ],
   "priceDefaults": [
