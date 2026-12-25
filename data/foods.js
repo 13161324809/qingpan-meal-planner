@@ -270,7 +270,7 @@ globalThis.QingpanBuiltinFoods = {
       "flavor": "",
       "unitGrams": null,
       "price": null,
-      "notes": "USDA SR28 NDB19335 Sugars, granulated每100g参考值；采用数据库能量387kcal，不强行改成碳水×4。来源：https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg19.pdf 膳食纤维：白砂糖膳食纤维0g/100g。",
+      "notes": "USDA SR28 NDB19335 Sugars, granulated每100g参考值；采用数据库能量387kcal，不强行改成碳水×4。来源：https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg19.pdf 膳食纤维：白砂糖膳食纤维0g/100g。 2026-12-25确认纳入日常烹饪记录：按实际添加克数计，约3.87kcal/g；已有食材不重复新增。",
       "purchase": {
         "amount": 4,
         "quantity": 400,
@@ -554,21 +554,21 @@ globalThis.QingpanBuiltinFoods = {
       "fat": 100,
       "carbs": 0,
       "sodium": 0,
-      "notes": "标签每100g：3700kJ、脂肪100g、蛋白质0g、碳水0g、钠0mg；饱和脂肪16g、多不饱和脂肪59g、单不饱和脂肪未从照片确认。正面油种未拍到，暂不推断。 膳食纤维：纯食用油不含膳食纤维；该值非包装单列标示。",
+      "notes": "标签每100g：3700kJ、脂肪100g、蛋白质0g、碳水0g、钠0mg；饱和脂肪16g、多不饱和脂肪59g、单不饱和脂肪未从照片确认。正面油种未拍到，暂不推断。 膳食纤维：纯食用油不含膳食纤维；该值非包装单列标示。 2026-12-25用户确认900mL/11元；估算密度0.92g/mL，仅用于体积与质量换算。",
       "flavor": "",
       "edibleRatio": 1,
       "nutritionBasis": "edible",
       "unitGrams": null,
-      "price": null,
+      "price": 11,
       "weightMode": "包装产品净重",
       "purchase": {
-        "amount": 10.59,
+        "amount": 11,
         "quantity": 900,
         "unit": "ml",
         "yield": 1,
-        "density": 1,
+        "density": 0.92,
         "estimated": true,
-        "note": "按用户要求，费用按1ml≈1g粗估；只用于费用，不改变营养。"
+        "note": "2026-12-25用户确认900mL/11元。按约0.92g/mL估算整瓶828g；营养按实际称重克数计算。"
       },
       "fiber": 0,
       "fiberSource": "食物成分常识",
@@ -1301,6 +1301,37 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-24用户包装照片：500g/2元；每100g能量1107kJ（约264.6kcal）、蛋白质7.2g、脂肪0g、碳水57.9g、糖2.1g、钠0mg。按包装状态称重；煮后吸水，不能直接按煮熟面条100g套用。",
       "fiberEstimated": true,
       "fiberSource": "未标注"
+    },
+    {
+      "id": "photo-20261225-pickled-vegetable-510g",
+      "name": "泡菜（照片款，固形物≥55%）",
+      "brand": "包装泡菜（品牌待确认）",
+      "category": "蔬菜",
+      "kcal": 39.913957934990435,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 9.8,
+      "sodium": 398,
+      "fiber": null,
+      "weightMode": "实际食用重量（含所夹带汤汁）",
+      "flavor": "泡菜",
+      "edibleRatio": 1,
+      "nutritionBasis": "包装标注每100g",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "purchase": {
+        "amount": null,
+        "quantity": 510,
+        "unit": "g",
+        "yield": 1,
+        "density": null,
+        "estimated": false,
+        "note": "包装标示510g、固形物≥55%；价格未提供。"
+      },
+      "notes": "2026-12-25包装照片：每100g能量167kJ、蛋白质0g、脂肪0g、碳水9.8g、钠398mg。包装净含量510g，固形物≥55%。钠不低，建议适量。品牌和价格待确认。",
+      "fiberEstimated": true,
+      "fiberSource": "包装未标示"
     }
   ],
   "priceDefaults": [
