@@ -1319,16 +1319,8 @@
       "unitGrams": null,
       "countMode": false,
       "price": null,
-      "purchase": {
-        "amount": null,
-        "quantity": 510,
-        "unit": "g",
-        "yield": 1,
-        "density": null,
-        "estimated": false,
-        "note": "包装标示510g、固形物≥55%；价格未提供。"
-      },
-      "notes": "2026-12-25包装照片：每100g能量167kJ、蛋白质0g、脂肪0g、碳水9.8g、钠398mg。包装净含量510g，固形物≥55%。钠不低，建议适量。品牌和价格待确认。",
+      "purchase": null,
+      "notes": "2026-12-25包装照片：每100g能量167kJ、蛋白质0g、脂肪0g、碳水9.8g、钠398mg。包装净含量510g，固形物≥55%。钠不低，建议适量。品牌和价格待确认。 采购价格未知，暂不创建purchase对象；包装净含量510g保留在备注，待有价格时补充。",
       "fiberEstimated": true,
       "fiberSource": "包装未标示"
     },
