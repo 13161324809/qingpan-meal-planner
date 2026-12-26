@@ -1331,6 +1331,29 @@
       "notes": "2026-12-25包装照片：每100g能量167kJ、蛋白质0g、脂肪0g、碳水9.8g、钠398mg。包装净含量510g，固形物≥55%。钠不低，建议适量。品牌和价格待确认。",
       "fiberEstimated": true,
       "fiberSource": "包装未标示"
+    },
+    {
+      "id": "photo-20261226-xinjiang-latiaozi-dried-noodles",
+      "name": "新疆拉条子挂面（干面）",
+      "brand": "包装款（品牌未确认）",
+      "category": "主食",
+      "kcal": 354.9235181644359,
+      "protein": 13.3,
+      "fat": 1.3,
+      "carbs": 71.2,
+      "sodium": 543,
+      "fiber": null,
+      "weightMode": "包装干面重量（煮前称重）",
+      "flavor": "原味",
+      "edibleRatio": 1,
+      "nutritionBasis": "包装营养成分表每100g干面",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "purchase": null,
+      "notes": "2026-12-26用户包装照片：每100g能量1485kJ（约354.9kcal）、蛋白质13.3g、脂肪1.3g、饱和脂肪0.4g、碳水71.2g、糖5.6g、钠543mg。价格、净含量、品牌未提供，待补充。应按未煮干面重量计；煮熟吸水后不能套用每100g干面热量。",
+      "fiberEstimated": true,
+      "fiberSource": "包装未标示"
     }
   ],
   "priceDefaults": [
