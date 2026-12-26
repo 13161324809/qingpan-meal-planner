@@ -1347,6 +1347,33 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-26用户包装照片：每100g能量1485kJ（约354.9kcal）、蛋白质13.3g、脂肪1.3g、饱和脂肪0.4g、碳水71.2g、糖5.6g、钠543mg。价格、净含量、品牌未提供，待补充。应按未煮干面重量计；煮熟吸水后不能套用每100g干面热量。",
       "fiberEstimated": true,
       "fiberSource": "包装未标示"
+    },
+    {
+      "id": "generic-north-firm-tofu-400g-20261226",
+      "name": "北豆腐（老豆腐）",
+      "brand": "散装／品牌未提供",
+      "category": "豆制品",
+      "kcal": 100,
+      "protein": 10,
+      "fat": 6,
+      "carbs": 2,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "生豆腐实际重量（烹饪前）",
+      "flavor": "原味",
+      "edibleRatio": 1,
+      "nutritionBasis": "常见北豆腐估算值，非本商品包装实测",
+      "unitGrams": null,
+      "countMode": false,
+      "price": 1.25,
+      "purchase": {
+        "amount": 5,
+        "quantity": 400,
+        "unit": "g"
+      },
+      "notes": "2026-12-26用户提供价格5元/400g。营养为常见北豆腐参考估算，每100g约100kcal、蛋白质10g、脂肪6g、碳水2g；实际品牌和含水量会有差异。按烹饪前重量计，不含额外食用油。",
+      "fiberEstimated": true,
+      "fiberSource": "未提供营养标签"
     }
   ],
   "priceDefaults": [
