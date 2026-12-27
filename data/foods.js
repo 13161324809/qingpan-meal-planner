@@ -1369,7 +1369,11 @@ globalThis.QingpanBuiltinFoods = {
       "purchase": {
         "amount": 5,
         "quantity": 400,
-        "unit": "g"
+        "unit": "g",
+        "yield": 1,
+        "density": null,
+        "estimated": false,
+        "note": "400g/5元，按全部可食计"
       },
       "notes": "2026-12-26用户提供价格5元/400g。营养为常见北豆腐参考估算，每100g约100kcal、蛋白质10g、脂肪6g、碳水2g；实际品牌和含水量会有差异。按烹饪前重量计，不含额外食用油。",
       "fiberEstimated": true,
