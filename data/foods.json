@@ -1485,6 +1485,29 @@
       "notes": "2026-12-29用户照片，雪菜肉丝浇头80g/包；每100g 759kJ、蛋白质7.8g、脂肪13.8g、碳水6.8g、钠1151mg。整包约145.1kcal、钠921mg。价格未知，未创建采购对象。",
       "fiberEstimated": true,
       "fiberSource": "包装未标示"
+    },
+    {
+      "id": "photo-20261229-yihao-sichu-tender-beef-200g",
+      "name": "一号私厨嫩滑牛肉片（200g）",
+      "brand": "一号私厨",
+      "category": "肉鱼海鲜",
+      "kcal": 100.38240917782026,
+      "protein": 12.1,
+      "fat": 4,
+      "carbs": 3.9,
+      "sodium": 667,
+      "fiber": null,
+      "weightMode": "冷冻产品解冻后实际使用重量（烹饪前）",
+      "flavor": "嫩滑调味",
+      "edibleRatio": 1,
+      "nutritionBasis": "包装营养成分表每100g",
+      "unitGrams": 200,
+      "countMode": false,
+      "price": null,
+      "purchase": null,
+      "notes": "2026-12-29包装照片：净含量200g；每100g能量420kJ、蛋白质12.1g、脂肪4.0g、碳水3.9g、钠667mg。产品为速冻调制生制品，配料含牛肉、水、植物油、食用马铃薯淀粉、大豆分离蛋白、白砂糖等。价格未提供，purchase为null；烹饪额外用油需另算。",
+      "fiberEstimated": true,
+      "fiberSource": "包装未标示"
     }
   ],
   "priceDefaults": [
