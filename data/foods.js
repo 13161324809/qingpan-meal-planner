@@ -1509,6 +1509,29 @@ globalThis.QingpanBuiltinFoods = {
       "notes": "2026-12-29包装照片：净含量200g；每100g能量420kJ、蛋白质12.1g、脂肪4.0g、碳水3.9g、钠667mg。产品为速冻调制生制品，配料含牛肉、水、植物油、食用马铃薯淀粉、大豆分离蛋白、白砂糖等。价格未提供，purchase为null；烹饪额外用油需另算。",
       "fiberEstimated": true,
       "fiberSource": "包装未标示"
+    },
+    {
+      "id": "photo-20261230-green-packaged-tofu",
+      "name": "袋装豆腐（绿袋，品牌待确认）",
+      "brand": "待确认",
+      "category": "豆类坚果",
+      "kcal": 97.51434034416826,
+      "protein": 7.5,
+      "fat": 6.4,
+      "carbs": 2.6,
+      "sodium": null,
+      "fiber": null,
+      "weightMode": "开袋后豆腐实际食用重量",
+      "flavor": "原味",
+      "edibleRatio": 1,
+      "nutritionBasis": "2026-12-30包装照片每100g；能量读数约408kJ，待清晰照片复核",
+      "unitGrams": null,
+      "countMode": false,
+      "price": null,
+      "purchase": null,
+      "notes": "用户上传绿袋豆腐包装照片。可辨认蛋白质7.5g、脂肪6.4g、碳水2.6g；能量约408kJ（模糊待复核）；钠含量、品牌、净含量、购买价格不清晰。与散装北豆腐区分录入，价格未知不生成purchase。",
+      "fiberEstimated": true,
+      "fiberSource": "包装未标示"
     }
   ],
   "priceDefaults": [
